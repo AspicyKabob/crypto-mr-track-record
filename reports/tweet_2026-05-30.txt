@@ -1,0 +1,9 @@
+Paper Trading Day 0 | 2026-05-30
+
+Trades: 0 | Win Rate: 0.0%
+Gross PnL: $0.00
+Cumulative: 1 trades | 0.0% WR | $0.00
+
+Strategy: Mean-reversion z-score
+Assets: SOL-USD, ETH-USD, DOGE-USD
+#PaperTrading #Crypto #AlgoTrading

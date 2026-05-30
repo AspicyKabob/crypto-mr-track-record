@@ -1,0 +1,59 @@
+# Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# PyCharm / VSCode
+.idea/
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# Raw data files (too large for git, auto-downloaded)
+data/raw/*.csv
+data/candles/
+
+# Keep reports in git (track record)
+!reports/
+!reports/*.md
+!reports/*.json
+!reports/*.txt
+
+# Keep cumulative stats
+!data/cumulative_stats.json
+
+# SQLite DB (too large, regenerated)
+data/*.db
+*.db
+
+# Model checkpoints
+*.pt
+*.pth
+
+# Coverage
+.coverage
+htmlcov/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Omo
+.omo/
