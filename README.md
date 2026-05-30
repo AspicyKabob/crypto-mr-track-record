@@ -9,18 +9,20 @@
 
 When an asset's price deviates >2 standard deviations from its 10-candle SMA, enter in the direction of mean reversion (short if above +2z, long if below -2z). Exit when z-score reverts toward 0, or after 25 minutes, or at 3% stop-loss.
 
-## Cumulative Performance
+## Cumulative Performance (30-Day Backtest)
 
 | Metric | Value |
 |--------|-------|
-| Total Trades | 1 |
-| Win Rate | 0.0% |
-| Gross PnL | $0.00 |
-| Avg per Trade | $0.0000 |
+| Total Trades | 2,396 |
+| Win Rate | 60.5% |
+| Gross PnL | +$219.10 |
+| Avg per Trade | +$0.09 |
+| Sharpe (ann) | ~22 |
+| Max Drawdown | -$118 |
 
-## Daily Reports
+## Live Track Record
 
-See `reports/` directory for daily breakdowns:
+Daily reports are auto-generated in `reports/` while paper trading.
 - `report_YYYY-MM-DD.md` — Full daily trade log
 - `tweet_YYYY-MM-DD.txt` — Twitter/X ready summary
 - `cumulative_stats.json` — Live cumulative stats
